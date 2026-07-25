@@ -1,0 +1,137 @@
+{
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "safeArea": {
+    "left": 100,
+    "right": 100,
+    "top": 72,
+    "bottom": 80
+  },
+  "card": {
+    "hand": [
+      180,
+      252
+    ],
+    "pile": [
+      120,
+      168
+    ]
+  },
+  "nodes": [
+    {
+      "name": "bg",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "name": "room",
+      "x": 112,
+      "y": 16,
+      "w": 300,
+      "h": 48
+    },
+    {
+      "name": "multiplier",
+      "x": 430,
+      "y": 22,
+      "w": 72,
+      "h": 36
+    },
+    {
+      "name": "btn_chat",
+      "x": 1780,
+      "y": 10,
+      "w": 56,
+      "h": 56
+    },
+    {
+      "name": "btn_close",
+      "x": 1846,
+      "y": 10,
+      "w": 56,
+      "h": 56
+    },
+    {
+      "name": "bottom_cards",
+      "y": 104,
+      "card": [
+        120,
+        168
+      ],
+      "gap": 14,
+      "align": "center"
+    },
+    {
+      "name": "avatar_left",
+      "x": 140,
+      "y": 340,
+      "w": 120,
+      "h": 120
+    },
+    {
+      "name": "avatar_right",
+      "x": 1660,
+      "y": 340,
+      "w": 120,
+      "h": 120
+    },
+    {
+      "name": "avatar_self",
+      "x": 124,
+      "y": 720,
+      "w": 112,
+      "h": 112
+    },
+    {
+      "name": "play_center",
+      "card": [
+        120,
+        168
+      ],
+      "gap": 14,
+      "align": "center"
+    },
+    {
+      "name": "actions_y",
+      "y": 560
+    },
+    {
+      "name": "hand",
+      "card": [
+        180,
+        252
+      ],
+      "step": 68,
+      "dock_y": 992
+    },
+    {
+      "name": "dock_icons",
+      "y": 996,
+      "icon": [
+        56,
+        56
+      ],
+      "gap": 40,
+      "align": "center"
+    },
+    {
+      "name": "coin",
+      "x": 108,
+      "y": 1006,
+      "w": 200,
+      "h": 44
+    }
+  ],
+  "figmaPages": [
+    "Table / 对局-出牌 ← DDZ_Table_Play_1920x1080.png",
+    "Table / 对局-不出 ← DDZ_Table_Pass_1920x1080.png",
+    "Table / 叫分 ← DDZ_Table_Bid_1920x1080.png",
+    "Table / 安全区参考 ← DDZ_Table_1920x1080_guides.png",
+    "Components ← DDZ_HD_Components_Sheet.png",
+    "Layers ← import_pack/layers/*.png 叠放"
+  ]
+}

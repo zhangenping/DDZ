@@ -1,0 +1,614 @@
+[
+  {
+    "name": "bg_beach_main",
+    "file": "widgets/bg_beach_main.png",
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 1080,
+    "group": "bg"
+  },
+  {
+    "name": "bg_deco_palm_l",
+    "file": "widgets/bg_deco_palm_l.png",
+    "x": 0,
+    "y": 280,
+    "w": 360,
+    "h": 720,
+    "group": "bg"
+  },
+  {
+    "name": "bg_table_mask",
+    "file": "widgets/bg_table_mask.png",
+    "x": 0,
+    "y": 660,
+    "w": 1920,
+    "h": 420,
+    "group": "bg"
+  },
+  {
+    "name": "bg_deco_camp_r",
+    "file": "widgets/bg_deco_camp_r.png",
+    "x": 1530,
+    "y": 410,
+    "w": 420,
+    "h": 640,
+    "group": "bg"
+  },
+  {
+    "name": "hud_top_bg",
+    "file": "widgets/hud_top_bg.png",
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 72,
+    "group": "hud"
+  },
+  {
+    "name": "hud_room",
+    "file": "widgets/hud_room.png",
+    "x": 112,
+    "y": 16,
+    "w": 300,
+    "h": 48,
+    "group": "hud"
+  },
+  {
+    "name": "badge_multiplier",
+    "file": "widgets/badge_multiplier.png",
+    "x": 430,
+    "y": 22,
+    "w": 72,
+    "h": 36,
+    "group": "hud"
+  },
+  {
+    "name": "hud_btn_chat",
+    "file": "widgets/hud_btn_chat.png",
+    "x": 1780,
+    "y": 10,
+    "w": 56,
+    "h": 56,
+    "group": "hud"
+  },
+  {
+    "name": "hud_btn_close",
+    "file": "widgets/hud_btn_close.png",
+    "x": 1846,
+    "y": 10,
+    "w": 56,
+    "h": 56,
+    "group": "hud"
+  },
+  {
+    "name": "tag_bottom",
+    "file": "widgets/tag_bottom.png",
+    "x": 910,
+    "y": 64,
+    "w": 100,
+    "h": 32,
+    "group": "cards"
+  },
+  {
+    "name": "bottom_0_As",
+    "file": "widgets/bottom_0_As.png",
+    "x": 766,
+    "y": 104,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "bottom_1_Kh",
+    "file": "widgets/bottom_1_Kh.png",
+    "x": 900,
+    "y": 104,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "bottom_2_Qc",
+    "file": "widgets/bottom_2_Qc.png",
+    "x": 1034,
+    "y": 104,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "avatar_L_char",
+    "file": "widgets/avatar_L_char.png",
+    "x": 140,
+    "y": 340,
+    "w": 120,
+    "h": 120,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_L_frame",
+    "file": "widgets/avatar_L_frame.png",
+    "x": 140,
+    "y": 340,
+    "w": 120,
+    "h": 120,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_L_count",
+    "file": "widgets/avatar_L_count.png",
+    "x": 278,
+    "y": 346,
+    "w": 96,
+    "h": 108,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_L_name",
+    "file": "widgets/avatar_L_name.png",
+    "x": 116,
+    "y": 470,
+    "w": 168,
+    "h": 40,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_R_char",
+    "file": "widgets/avatar_R_char.png",
+    "x": 1660,
+    "y": 340,
+    "w": 120,
+    "h": 120,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_R_frame",
+    "file": "widgets/avatar_R_frame.png",
+    "x": 1660,
+    "y": 340,
+    "w": 120,
+    "h": 120,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_R_landlord",
+    "file": "widgets/avatar_R_landlord.png",
+    "x": 1680,
+    "y": 304,
+    "w": 80,
+    "h": 40,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_R_count",
+    "file": "widgets/avatar_R_count.png",
+    "x": 1546,
+    "y": 346,
+    "w": 96,
+    "h": 108,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_R_name",
+    "file": "widgets/avatar_R_name.png",
+    "x": 1636,
+    "y": 470,
+    "w": 168,
+    "h": 40,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_Self_char",
+    "file": "widgets/avatar_Self_char.png",
+    "x": 124,
+    "y": 720,
+    "w": 112,
+    "h": 112,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_Self_frame",
+    "file": "widgets/avatar_Self_frame.png",
+    "x": 124,
+    "y": 720,
+    "w": 112,
+    "h": 112,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_Self_count",
+    "file": "widgets/avatar_Self_count.png",
+    "x": 254,
+    "y": 722,
+    "w": 96,
+    "h": 108,
+    "group": "avatar"
+  },
+  {
+    "name": "avatar_Self_name",
+    "file": "widgets/avatar_Self_name.png",
+    "x": 96,
+    "y": 842,
+    "w": 168,
+    "h": 40,
+    "group": "avatar"
+  },
+  {
+    "name": "sideL_0_Kh",
+    "file": "widgets/sideL_0_Kh.png",
+    "x": 410,
+    "y": 300,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "sideL_1_Qc",
+    "file": "widgets/sideL_1_Qc.png",
+    "x": 458,
+    "y": 300,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "sideR_0_As",
+    "file": "widgets/sideR_0_As.png",
+    "x": 1246,
+    "y": 300,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "sideR_1_Ah",
+    "file": "widgets/sideR_1_Ah.png",
+    "x": 1294,
+    "y": 300,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "sideR_2_Ac",
+    "file": "widgets/sideR_2_Ac.png",
+    "x": 1342,
+    "y": 300,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "sideR_3_Ad",
+    "file": "widgets/sideR_3_Ad.png",
+    "x": 1390,
+    "y": 300,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "tag_three",
+    "file": "widgets/tag_three.png",
+    "x": 910,
+    "y": 288,
+    "w": 100,
+    "h": 30,
+    "group": "cards"
+  },
+  {
+    "name": "play_0_As",
+    "file": "widgets/play_0_As.png",
+    "x": 699,
+    "y": 332,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "play_1_Kh",
+    "file": "widgets/play_1_Kh.png",
+    "x": 833,
+    "y": 332,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "play_2_Qc",
+    "file": "widgets/play_2_Qc.png",
+    "x": 967,
+    "y": 332,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "play_3_6d",
+    "file": "widgets/play_3_6d.png",
+    "x": 1101,
+    "y": 332,
+    "w": 120,
+    "h": 168,
+    "group": "cards"
+  },
+  {
+    "name": "ui_timer",
+    "file": "widgets/ui_timer.png",
+    "x": 599,
+    "y": 372,
+    "w": 88,
+    "h": 88,
+    "group": "hud"
+  },
+  {
+    "name": "btn_hint",
+    "file": "widgets/btn_hint.png",
+    "x": 682,
+    "y": 560,
+    "w": 160,
+    "h": 72,
+    "group": "button"
+  },
+  {
+    "name": "btn_pass",
+    "file": "widgets/btn_pass.png",
+    "x": 870,
+    "y": 558,
+    "w": 180,
+    "h": 80,
+    "group": "button"
+  },
+  {
+    "name": "btn_play",
+    "file": "widgets/btn_play.png",
+    "x": 1078,
+    "y": 560,
+    "w": 160,
+    "h": 72,
+    "group": "button"
+  },
+  {
+    "name": "hand_0_10s",
+    "file": "widgets/hand_0_10s.png",
+    "x": 394,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_1_Jd",
+    "file": "widgets/hand_1_Jd.png",
+    "x": 462,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_2_Qc",
+    "file": "widgets/hand_2_Qc.png",
+    "x": 530,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_3_Kh",
+    "file": "widgets/hand_3_Kh.png",
+    "x": 598,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_4_As",
+    "file": "widgets/hand_4_As.png",
+    "x": 666,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_5_2h",
+    "file": "widgets/hand_5_2h.png",
+    "x": 734,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_6_6d",
+    "file": "widgets/hand_6_6d.png",
+    "x": 802,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_7_6h",
+    "file": "widgets/hand_7_6h.png",
+    "x": 870,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_8_Ah",
+    "file": "widgets/hand_8_Ah.png",
+    "x": 938,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_9_Ac",
+    "file": "widgets/hand_9_Ac.png",
+    "x": 1006,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_10_Kc",
+    "file": "widgets/hand_10_Kc.png",
+    "x": 1074,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_11_Qd",
+    "file": "widgets/hand_11_Qd.png",
+    "x": 1142,
+    "y": 682,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_12_2h",
+    "file": "widgets/hand_12_2h.png",
+    "x": 1210,
+    "y": 682,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_joker_big",
+    "file": "widgets/hand_joker_big.png",
+    "x": 1278,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "hand_joker_small",
+    "file": "widgets/hand_joker_small.png",
+    "x": 1346,
+    "y": 726,
+    "w": 180,
+    "h": 252,
+    "group": "hand"
+  },
+  {
+    "name": "dock_bg",
+    "file": "widgets/dock_bg.png",
+    "x": 0,
+    "y": 992,
+    "w": 1920,
+    "h": 96,
+    "group": "dock"
+  },
+  {
+    "name": "dock_menu",
+    "file": "widgets/dock_menu.png",
+    "x": 740,
+    "y": 996,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "dock_menu_label",
+    "file": "widgets/dock_menu_label.png",
+    "x": 740,
+    "y": 1054,
+    "w": 56,
+    "h": 22,
+    "group": "dock"
+  },
+  {
+    "name": "dock_undo",
+    "file": "widgets/dock_undo.png",
+    "x": 836,
+    "y": 996,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "dock_undo_label",
+    "file": "widgets/dock_undo_label.png",
+    "x": 836,
+    "y": 1054,
+    "w": 56,
+    "h": 22,
+    "group": "dock"
+  },
+  {
+    "name": "dock_play",
+    "file": "widgets/dock_play.png",
+    "x": 932,
+    "y": 996,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "dock_play_label",
+    "file": "widgets/dock_play_label.png",
+    "x": 932,
+    "y": 1054,
+    "w": 56,
+    "h": 22,
+    "group": "dock"
+  },
+  {
+    "name": "dock_ff",
+    "file": "widgets/dock_ff.png",
+    "x": 1028,
+    "y": 996,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "dock_ff_label",
+    "file": "widgets/dock_ff_label.png",
+    "x": 1028,
+    "y": 1054,
+    "w": 56,
+    "h": 22,
+    "group": "dock"
+  },
+  {
+    "name": "dock_setting",
+    "file": "widgets/dock_setting.png",
+    "x": 1124,
+    "y": 996,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "dock_setting_label",
+    "file": "widgets/dock_setting_label.png",
+    "x": 1124,
+    "y": 1054,
+    "w": 56,
+    "h": 22,
+    "group": "dock"
+  },
+  {
+    "name": "info_coin",
+    "file": "widgets/info_coin.png",
+    "x": 108,
+    "y": 1006,
+    "w": 200,
+    "h": 44,
+    "group": "dock"
+  }
+]

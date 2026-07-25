@@ -1,0 +1,36 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ddz
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ddz
+    volumes:
+      - ddz_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ddz -d ddz"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: always
+
+  ddz-server:
+    image: ddz-server:latest
+    ports:
+      - "9000:9000"
+    environment:
+      PORT: "9000"
+      JWT_SECRET: ${JWT_SECRET}
+      DATABASE_URL: ${DATABASE_URL}
+      PUBLIC_WS_URL: ${PUBLIC_WS_URL}
+      NODE_ENV: production
+      MATCH_BOT_FILL: "true"
+      GUEST_START_COIN: "1000"
+      BASE_STAKE: "100"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: always
+
+volumes:
+  ddz_pg_data:

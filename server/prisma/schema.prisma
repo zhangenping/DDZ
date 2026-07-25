@@ -1,0 +1,74 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        BigInt   @id @default(autoincrement())
+  userId    String   @unique @map("user_id") @db.VarChar(32)
+  nickname  String   @db.VarChar(32)
+  coin      BigInt   @default(1000)
+  guestKey  String?  @unique @map("guest_key") @db.VarChar(64)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  players MatchPlayer[]
+  ledgers CoinLedger[]
+
+  @@map("users")
+}
+
+model Match {
+  id           BigInt    @id @default(autoincrement())
+  roomId       String    @unique @map("room_id") @db.VarChar(32)
+  mode         String    @default("classic") @db.VarChar(16)
+  landlordSeat Int?      @map("landlord_seat") @db.SmallInt
+  bid          Int?      @db.SmallInt
+  winnerSide   String?   @map("winner_side") @db.VarChar(16)
+  multiplier   Int       @default(1)
+  startedAt    DateTime  @default(now()) @map("started_at")
+  endedAt      DateTime? @map("ended_at")
+  status       String    @default("playing") @db.VarChar(16)
+
+  players MatchPlayer[]
+  ledgers CoinLedger[]
+
+  @@map("matches")
+}
+
+model MatchPlayer {
+  id         BigInt  @id @default(autoincrement())
+  matchId    BigInt  @map("match_id")
+  userId     String  @map("user_id") @db.VarChar(32)
+  seat       Int     @db.SmallInt
+  isLandlord Boolean @default(false) @map("is_landlord")
+  isBot      Boolean @default(false) @map("is_bot")
+  coinDelta  BigInt  @default(0) @map("coin_delta")
+
+  match Match @relation(fields: [matchId], references: [id])
+  user  User  @relation(fields: [userId], references: [userId])
+
+  @@unique([matchId, seat])
+  @@index([userId])
+  @@map("match_players")
+}
+
+model CoinLedger {
+  id           BigInt   @id @default(autoincrement())
+  userId       String   @map("user_id") @db.VarChar(32)
+  matchId      BigInt?  @map("match_id")
+  delta        BigInt
+  balanceAfter BigInt   @map("balance_after")
+  reason       String   @db.VarChar(32)
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  user  User   @relation(fields: [userId], references: [userId])
+  match Match? @relation(fields: [matchId], references: [id])
+
+  @@index([userId, createdAt(sort: Desc)])
+  @@map("coin_ledgers")
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "name": "lobby_bg",
+    "file": "lobby_widgets/lobby_bg.png",
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 1080,
+    "group": "bg"
+  },
+  {
+    "name": "lobby_mode_classic",
+    "file": "lobby_widgets/lobby_mode_classic.png",
+    "x": 307,
+    "y": 308,
+    "w": 313,
+    "h": 470,
+    "group": "mode"
+  },
+  {
+    "name": "lobby_mode_happy",
+    "file": "lobby_widgets/lobby_mode_happy.png",
+    "x": 638,
+    "y": 308,
+    "w": 313,
+    "h": 470,
+    "group": "mode"
+  },
+  {
+    "name": "lobby_mode_lai",
+    "file": "lobby_widgets/lobby_mode_lai.png",
+    "x": 969,
+    "y": 308,
+    "w": 313,
+    "h": 470,
+    "group": "mode"
+  },
+  {
+    "name": "lobby_mode_flash",
+    "file": "lobby_widgets/lobby_mode_flash.png",
+    "x": 1300,
+    "y": 308,
+    "w": 313,
+    "h": 470,
+    "group": "mode"
+  },
+  {
+    "name": "lobby_btn_menu",
+    "file": "lobby_widgets/lobby_btn_menu.png",
+    "x": 1846,
+    "y": 20,
+    "w": 56,
+    "h": 56,
+    "group": "hud"
+  },
+  {
+    "name": "lobby_dock_bg",
+    "file": "lobby_widgets/lobby_dock_bg.png",
+    "x": 100,
+    "y": 988,
+    "w": 1720,
+    "h": 76,
+    "group": "dock"
+  },
+  {
+    "name": "lobby_avatar_char",
+    "file": "lobby_widgets/lobby_avatar_char.png",
+    "x": 128,
+    "y": 998,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "lobby_avatar_frame",
+    "file": "lobby_widgets/lobby_avatar_frame.png",
+    "x": 128,
+    "y": 998,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "lobby_icon_coin",
+    "file": "lobby_widgets/lobby_icon_coin.png",
+    "x": 520,
+    "y": 998,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  },
+  {
+    "name": "lobby_badge_season",
+    "file": "lobby_widgets/lobby_badge_season.png",
+    "x": 720,
+    "y": 998,
+    "w": 56,
+    "h": 56,
+    "group": "dock"
+  }
+]
